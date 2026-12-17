@@ -1,6 +1,6 @@
 # 🎧 Stainify
 
-[![Live Demo](https://img.shields.io/badge/Live%20Site-Visit%20Stainify-1DB954?style=for-the-badge&logo=githubpages&logoColor=white)](https://kashif1221.github.io/Stainify/)
+[![Live Demo](https://img.shields.io/badge/Live%20Site-Visit%20Stainify-1DB954?style=for-the-badge&)](https://kashif1221.github.io/Stainify/)
 [![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-FF6B6B?style=for-the-badge)](#about-the-project)
 [![Built With](https://img.shields.io/badge/Built%20With-HTML%20%26%20Learning-4ECDC4?style=for-the-badge)](#whats-inside)
 
