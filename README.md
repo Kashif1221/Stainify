@@ -29,6 +29,14 @@ I didn't start with a rigid blueprint—mostly wrote code, hit errors, traced wh
 
 ---
 
+## How to View / Run
+
+No setup or dependencies are required:
+
+1. Download or open **`Stainify.html`** from this repository.
+2. Double-click **`Stainify.html`** to open it directly in any web browser (such as Chrome, Edge, or Firefox), or open it once GitHub Pages is enabled.
+
+
 ## Author
 
 **Kashif Malik** (`Kashif1221`)  
