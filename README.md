@@ -18,9 +18,8 @@ A fun personal project built through hands-on learning, inspired by Spotify.
 
 ## What's Inside
 
-- `index.html` — Main entry page and structure for the project
+- `Stainify.html` — Main entry page and structure for the project
 - `README.md` — Project overview and notes
-- Additional `.md` / project files — Notes and documentation kept alongside the build
 
 ---
 
