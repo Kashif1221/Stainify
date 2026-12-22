@@ -24,8 +24,14 @@ A fun personal project built through hands-on learning, inspired by Spotify.
 
 | File | Description |
 | :--- | :--- |
-| `index.html` | Main entry page and structure for the project |
+| `index.html` | Responsive login page and main project entry point |
 | `README.md` | Project overview, setup notes, and live link |
+
+---
+
+## 📱 Responsive Design
+
+The login page adapts to mobile, tablet, and desktop screens with a fluid layout, touch-friendly controls, and spacing that works on short viewports. Form fields have associated labels and mobile browsers can use the username and password autocomplete hints.
 
 ---
 
